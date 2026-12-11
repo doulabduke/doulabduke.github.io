@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | Dou Lab</title>
+    <meta name="claude:search" content="The research page of a lab website template, in a dark theme with an overview text section followed by cards for individual projects and the methods the lab uses.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo" aria-label="Dou Lab home">
+                <svg class="logo-mark" viewBox="0 0 44 48" aria-hidden="true"><path class="logo-mark__bowl" d="M3.5 3 H22 C34.5 3 41 12.6 41 24 C41 35.4 34.5 45 22 45 H3.5"/><path class="logo-mark__chrom" d="M6.8 10.5 Q6.8 16 10.2 20.5 Q6.8 26.5 6.8 38"/><path class="logo-mark__chrom" d="M15.7 10.5 Q15.7 16 12.3 20.5 Q15.7 26.5 15.7 38"/><path class="logo-mark__bands" d="M5.5 13.7 L8.7 13.7 M13.8 13.7 L17.0 13.7 M5.9 28.8 L9.1 28.8 M13.4 28.8 L16.6 28.8 M5.3 33.6 L8.5 33.6 M14.0 33.6 L17.2 33.6"/><ellipse class="logo-mark__centromere" cx="11.25" cy="20.5" rx="2.4" ry="1.3"/></svg><span class="logo-word">ou Lab</span></a>
+            <div class="navbar__toggle" id="mobile-menu" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false">
+                <svg class="helix-icon" viewBox="0 0 28 28" aria-hidden="true">
+                    <g class="helix-icon__rungs"></g>
+                    <path class="helix-icon__strand helix-icon__mid" d="M3 14 H25"></path>
+                    <path class="helix-icon__strand helix-icon__a" d="M3 7 H25"></path>
+                    <path class="helix-icon__strand helix-icon__b" d="M3 21 H25"></path>
+                </svg>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links">
+                        Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="research.html" class="navbar__links is-current">
+                        Research</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="people.html" class="navbar__links">
+                        People</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="news.html" class="navbar__links">
+                        News</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="contact.html" class="button">
+                        Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page page--research">
+        <header class="page__header">
+            <h1>Our Research</h1>
+            <p>Our lab’s research focus is to understand how immune tolerance deteriorates into autoreactivity and disease from a lncRNA and epigenetic gene regulation perspective.</p>
+        </header>
+
+        <section class="coming-soon">
+            <p>Coming soon!</p>
+        </section>
+
+        <!-- The overview, Projects and Methods sections below are hidden for now.
+             To bring them back, delete this Coming soon section and remove " research-off" from each section. -->
+
+        <section class="page__section research-off">
+            <div class="research__intro">
+                <p class="placeholder-note">Placeholder text: replace with your lab's research overview.</p>
+                <p>Start with the big question the lab is trying to answer and why it matters. Two or three sentences that a visitor from outside the field can follow work best here.</p>
+                <p>Then describe the approach: the systems you study, the scale you work at, and what makes the lab's angle on the problem distinctive.</p>
+                <p>Close with where the work is heading, such as new directions, collaborations or funding that shape the next few years.</p>
+            </div>
+        </section>
+
+        <section class="page__section research-off">
+            <h2>Projects</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <i class="fa-solid fa-flask"></i>
+                    <h3>Project title one</h3>
+                    <p>A short description of the project: the question it asks, the approach, and what you hope to learn.</p>
+                    <span class="tag">Ongoing</span>
+                </article>
+                <article class="info-card">
+                    <i class="fa-solid fa-dna"></i>
+                    <h3>Project title two</h3>
+                    <p>A short description of the project: the question it asks, the approach, and what you hope to learn.</p>
+                    <span class="tag">Ongoing</span>
+                </article>
+                <article class="info-card">
+                    <i class="fa-solid fa-microscope"></i>
+                    <h3>Project title three</h3>
+                    <p>A short description of the project: the question it asks, the approach, and what you hope to learn.</p>
+                    <span class="tag">New</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="page__section research-off">
+            <h2>Methods</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <i class="fa-solid fa-vials"></i>
+                    <h3>Method one</h3>
+                    <p>What this technique is and how the lab uses it in its projects.</p>
+                </article>
+                <article class="info-card info-card--mouse">
+                    <svg class="peek-mouse" viewBox="0 0 120 80" aria-hidden="true">
+                        <defs>
+                            <clipPath id="mouseEdge"><rect x="0" y="0" width="120" height="62"></rect></clipPath>
+                        </defs>
+                        <g clip-path="url(#mouseEdge)">
+                            <g class="peek-mouse__head">
+                                <circle class="peek-mouse__ear" cx="34" cy="30" r="15"></circle>
+                                <circle class="peek-mouse__ear" cx="86" cy="30" r="15"></circle>
+                                <circle class="peek-mouse__ear-in" cx="34" cy="31" r="9"></circle>
+                                <circle class="peek-mouse__ear-in" cx="86" cy="31" r="9"></circle>
+                                <ellipse class="peek-mouse__face" cx="60" cy="56" rx="30" ry="25"></ellipse>
+                                <g class="peek-mouse__eyes">
+                                    <ellipse cx="49" cy="50" rx="3.4" ry="4"></ellipse>
+                                    <ellipse cx="71" cy="50" rx="3.4" ry="4"></ellipse>
+                                    <circle class="peek-mouse__glint" cx="50.2" cy="48.6" r="1.1"></circle>
+                                    <circle class="peek-mouse__glint" cx="72.2" cy="48.6" r="1.1"></circle>
+                                </g>
+                                <ellipse class="peek-mouse__nose" cx="60" cy="59" rx="3.6" ry="2.8"></ellipse>
+                                <g class="peek-mouse__whiskers">
+                                    <path d="M52 59 L30 55 M52 61 L29 62 M68 59 L90 55 M68 61 L91 62"></path>
+                                </g>
+                            </g>
+                        </g>
+                        <ellipse class="peek-mouse__paw" cx="44" cy="63" rx="7" ry="4.5"></ellipse>
+                        <ellipse class="peek-mouse__paw" cx="76" cy="63" rx="7" ry="4.5"></ellipse>
+                        <path class="peek-mouse__toes" d="M40 61.5 v3 M44 61 v3.5 M48 61.5 v3 M72 61.5 v3 M76 61 v3.5 M80 61.5 v3"></path>
+                    </svg>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Method two</h3>
+                    <p>What this technique is and how the lab uses it in its projects.</p>
+                </article>
+                <article class="info-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h3>Method three</h3>
+                    <p>What this technique is and how the lab uses it in its projects.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <a href="index.html" class="site-footer__logo" aria-label="Dou Lab home"><svg class="logo-mark" viewBox="0 0 44 48" aria-hidden="true"><path class="logo-mark__bowl" d="M3.5 3 H22 C34.5 3 41 12.6 41 24 C41 35.4 34.5 45 22 45 H3.5"/><path class="logo-mark__chrom" d="M6.8 10.5 Q6.8 16 10.2 20.5 Q6.8 26.5 6.8 38"/><path class="logo-mark__chrom" d="M15.7 10.5 Q15.7 16 12.3 20.5 Q15.7 26.5 15.7 38"/><path class="logo-mark__bands" d="M5.5 13.7 L8.7 13.7 M13.8 13.7 L17.0 13.7 M5.9 28.8 L9.1 28.8 M13.4 28.8 L16.6 28.8 M5.3 33.6 L8.5 33.6 M14.0 33.6 L17.2 33.6"/><ellipse class="logo-mark__centromere" cx="11.25" cy="20.5" rx="2.4" ry="1.3"/></svg><span class="logo-word">ou Lab</span></a>
+            <nav class="site-footer__nav" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="research.html">Research</a>
+                <a href="people.html">People</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+        <p class="site-footer__copy">© Dou Lab, Duke University. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
